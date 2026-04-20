@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAJA LUCK V2</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#f3f3f3;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    background:linear-gradient(135deg,#ffb3b3,#ffe6e6);
+    font-weight:700;
+    color:#b30000;
+}
+
+/* BANNER */
+.banner{
+    margin:12px;
+    padding:20px;
+    border-radius:20px;
+    color:white;
+    background:linear-gradient(135deg,#1a0000,#ff2e2e);
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.banner h2{margin:0;font-size:18px;}
+.banner p{font-size:12px;}
+.banner .price{
+    font-size:32px;
+    font-weight:bold;
+    color:#ffd700;
+}
+
+/* NOTICE */
+.notice{
+    margin:10px;
+    padding:10px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.9);
+    backdrop-filter:blur(5px);
+    display:flex;
+    justify-content:space-between;
+    font-size:13px;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    gap:10px;
+    padding:10px;
+}
+.menu div{
+    flex:1;
+    padding:12px;
+    border-radius:15px;
+    text-align:center;
+    background:white;
+    font-size:13px;
+}
+.menu .active{
+    background:linear-gradient(135deg,#7b5cff,#a18bff);
+    color:white;
+}
+
+/* GAME CARDS */
+.games{
+    display:flex;
+    gap:12px;
+    padding:10px;
+    overflow:auto;
+}
+
+.card{
+    min-width:130px;
+    border-radius:20px;
+    padding:15px;
+    color:white;
+    font-weight:600;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    position:relative;
+}
+
+/* ICON */
+.card img{
+    width:35px;
+    position:absolute;
+    top:10px;
+    right:10px;
+}
+
+/* COLORS */
+.red{background:linear-gradient(135deg,#ff3c3c,#ff7b7b);}
+.orange{background:linear-gradient(135deg,#ff7b00,#ffb347);}
+.green{background:linear-gradient(135deg,#00c9a7,#92fe9d);}
+.pink{background:linear-gradient(135deg,#ff4ecd,#ff9a9e);}
+
+/* POPUP */
+.popup{
+    position:absolute;
+    right:15px;
+    top:260px;
+    background:#4b2cff;
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    font-size:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* MINI */
+.mini-title{
+    padding-left:12px;
+    font-weight:600;
+}
+
+.mini{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    padding:10px;
+}
+
+.mini div{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    font-weight:500;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FLOAT BUTTON */
+.float{
+    position:fixed;
+    right:18px;
+    bottom:85px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:24px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* NAV */
+.nav{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    padding:10px 0;
+    border-top:1px solid #ddd;
+    box-shadow:0 -2px 10px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div>💡 RAJA LUCK V2</div>
+    <div>🔔</div>
+</div>
+
+<div class="banner">
+    <h2>DEPOSIT BONUS</h2>
+    <p>Earn bonuses through deposits</p>
+    <div class="price">₹9,999</div>
+</div>
+
+<div class="notice">
+    <span>Welcome your participation</span>
+    <span>more ></span>
+</div>
+
+<div class="menu">
+    <div class="active">Lobby</div>
+    <div>Mini Games</div>
+    <div>Popular</div>
+</div>
+
+<div class="games">
+    <div class="card red">
+        Win Go
+        <img src="https://cdn-icons-png.flaticon.com/512/3132/3132693.png">
+    </div>
+
+    <div class="card orange">
+        K3
+        <img src="https://cdn-icons-png.flaticon.com/512/281/281769.png">
+    </div>
+
+    <div class="card green">
+        5D
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616489.png">
+    </div>
+
+    <div class="card pink">
+        TRX Win
+        <img src="https://cdn-icons-png.flaticon.com/512/825/825540.png">
+    </div>
+</div>
+
+<div class="popup">
+Cannot enter the game?<br>
+Click Reload and try again
+</div>
+
+<div class="mini-title">Mini Games</div>
+
+<div class="mini">
+    <div>✈️ Aviator</div>
+    <div>🏏 Cricket</div>
+    <div>🐔 Chicken</div>
+</div>
+
+<div class="float">≡</div>
+
+<div class="nav">
+    <div>🏠</div>
+    <div>📊</div>
+    <div>💰</div>
+    <div>👤</div>
+</div>
+
+</body>
+</html>
